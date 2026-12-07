@@ -1,0 +1,69 @@
+/* Design tokens — single source of truth for color, type, spacing, radius.
+   Change the brand palette here only; components consume these variables. */
+:root {
+  /* Color */
+  --color-bg: #F6F8F7;
+  --color-panel: #FFFFFF;
+  --color-ink: #13232B;
+  --color-muted: #4C6169;
+  --color-navy: #0E2A3B;   /* primary brand / headings */
+  --color-teal: #1F6F73;   /* accent — links, highlights */
+  --color-amber: #C7872E;  /* single secondary accent — CTAs only */
+  --color-line: #D9E2E1;
+  --color-danger: #B3432B;
+  --color-success: #2E7D52;
+
+  /* Type */
+  --font-display: 'Source Serif 4', Georgia, serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.0625rem;
+  --fs-lg: 1.375rem;
+  --fs-xl: 1.75rem;
+  --fs-2xl: 2.25rem;
+  --fs-3xl: 2.75rem;
+
+  /* Spacing scale (4px base) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+
+  /* Radius — kept minimal and consistent; this brand uses sharp, document-like edges */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --color-bg: #0B1518;
+    --color-panel: #111F24;
+    --color-ink: #EAF1EF;
+    --color-muted: #9FB3B2;
+    --color-navy: #CFE3E8;
+    --color-teal: #5FC2C2;
+    --color-amber: #E0A857;
+    --color-line: #233238;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme='dark'] {
+  --color-bg: #0B1518;
+  --color-panel: #111F24;
+  --color-ink: #EAF1EF;
+  --color-muted: #9FB3B2;
+  --color-navy: #CFE3E8;
+  --color-teal: #5FC2C2;
+  --color-amber: #E0A857;
+  --color-line: #233238;
+  color-scheme: dark;
+}
